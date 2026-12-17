@@ -1,0 +1,6 @@
+{
+  "name": "Athenaeum Grant",
+  "description": "Philanthropic scholarship discovery, verified document appraisal, multi-language fellowship drafting, and voice-assisted portal submission.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
